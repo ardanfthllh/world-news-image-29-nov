@@ -31,6 +31,13 @@ function of the code, so two runs write identical bytes.
 python3 main.py
 ```
 
+## Gate notes
+
+- Python 3.13 standard library only; nothing is installed, no network.
+- The program runs twice in the grader and both runs write identical
+  bytes (pure function of the code: no clock, no randomness, no input).
+- Output is one PNG, 1024x1024, well under the 1 MiB cap.
+
 ## Entry
 
 Built for the [make.fun](https://make.fun) bounty
